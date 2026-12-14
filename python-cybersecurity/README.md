@@ -51,6 +51,7 @@ A defensive Python notebook for cybersecurity students, covering programming fou
 - [Lab 10 — IOC Matcher](labs/lab-10/README.md) — compares three synthetic indicators against four synthetic security events, reports three matching events and one non-match, and embeds the practical screenshot.
 - [Lab 11 — JSON Security Log Analyzer](labs/lab-11/README.md) — reads synthetic JSON authentication events, counts successful and failed logins, groups failures by username, and flags accounts with repeated failures; screenshot evidence is embedded in the report.
 - [Lab 12 — HTTP Request](labs/lab-12/README.md) — sends one HTTPS GET request to `example.com` with a 10-second timeout, keeps TLS certificate verification enabled, and records HTTP 200 plus the HTML content type; screenshot evidence is embedded in the report.
+- [Lab 13 — System Inventory](labs/lab-13/README.md) — collects the local operating system, OS release, Python version and hostname using Python standard-library modules; hostname is redacted in the public report and screenshot evidence is embedded.
 
 ## Safe lab rules
 Use your own computer or disposable VM. Network exercises must target localhost, your own lab VMs or systems for which you have explicit permission. Use synthetic logs and test files. Do not scan public ranges, brute-force accounts, deploy malware, bypass access controls or collect other people's data.
