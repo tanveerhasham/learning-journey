@@ -48,6 +48,7 @@ A defensive Python notebook for cybersecurity students, covering programming fou
 - [Lab 07 — CSV Security Log Analysis](labs/lab-07/README.md) — reads synthetic CSV login events, counts successful and failed attempts, groups failures by username, and embeds the practical screenshot.
 - [Lab 08 — Regex Log Parser](labs/lab-08/README.md) — extracts timestamp, severity, username, action, status and IP fields from synthetic authentication logs; counts malformed lines and failed logins, with screenshot evidence embedded in the report.
 - [Lab 09 — Failed-Login Triage](labs/lab-09/README.md) — summarizes failed logins by account and flags accounts with two or more failures within a five-minute window for analyst review; screenshot evidence embedded in the report.
+- [Lab 10 — IOC Matcher](labs/lab-10/README.md) — compares three synthetic indicators against four synthetic security events, reports three matching events and one non-match, and embeds the practical screenshot.
 
 ## Safe lab rules
 Use your own computer or disposable VM. Network exercises must target localhost, your own lab VMs or systems for which you have explicit permission. Use synthetic logs and test files. Do not scan public ranges, brute-force accounts, deploy malware, bypass access controls or collect other people's data.
