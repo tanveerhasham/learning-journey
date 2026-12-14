@@ -1,0 +1,4 @@
+2026-12-14 10:00:00 INFO user=ali src_ip=198.51.100.25 domain=portal.example.test action=login
+2026-12-14 10:02:00 WARN user=ahmad src_ip=192.0.2.44 domain=suspicious-example.test action=download
+2026-12-14 10:04:00 INFO user=sara src_ip=203.0.113.18 domain=shop.example.test action=browse
+2026-12-14 10:05:00 ERROR user=ali src_ip=192.0.2.10 domain=bad-login.example.test action=login
