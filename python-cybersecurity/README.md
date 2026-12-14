@@ -55,6 +55,8 @@ A defensive Python notebook for cybersecurity students, covering programming fou
 - [Lab 14 — Integrity Manifest](labs/lab-14/README.md) — creates a SHA-256 JSON manifest for two test files, verifies unchanged content, and detects a modified file; screenshot evidence is embedded.
 - [Lab 15 — Unit Testing](labs/lab-15/README.md) — uses Python's `unittest` framework to test port validation and repeated failed-login detection across five test cases; screenshot evidence is embedded.
 
+- [Lab 16 — Mini Triage Tool](labs/lab-16/README.md) — analyzes seven synthetic authentication events, counts six failed logins by username, and flags accounts reaching a configurable threshold of three; screenshot evidence is embedded in the report.
+
 ## Safe lab rules
 Use your own computer or disposable VM. Network exercises must target localhost, your own lab VMs or systems for which you have explicit permission. Use synthetic logs and test files. Do not scan public ranges, brute-force accounts, deploy malware, bypass access controls or collect other people's data.
 
