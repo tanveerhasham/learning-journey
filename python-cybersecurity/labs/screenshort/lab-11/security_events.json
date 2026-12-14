@@ -1,0 +1,32 @@
+[
+    {
+        "timestamp": "2026-12-14T10:00:00",
+        "username": "ali",
+        "event": "LOGIN_SUCCESS",
+        "source_ip": "192.0.2.10"
+    },
+    {
+        "timestamp": "2026-12-14T10:02:00",
+        "username": "ahmad",
+        "event": "LOGIN_FAILED",
+        "source_ip": "192.0.2.20"
+    },
+    {
+        "timestamp": "2026-12-14T10:03:00",
+        "username": "ali",
+        "event": "LOGIN_FAILED",
+        "source_ip": "192.0.2.10"
+    },
+    {
+        "timestamp": "2026-12-14T10:05:00",
+        "username": "sara",
+        "event": "LOGIN_SUCCESS",
+        "source_ip": "192.0.2.30"
+    },
+    {
+        "timestamp": "2026-12-14T10:06:00",
+        "username": "ahmad",
+        "event": "LOGIN_FAILED",
+        "source_ip": "192.0.2.20"
+    }
+]
